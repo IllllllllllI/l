@@ -3,5 +3,5 @@
 	"as_donations":"",
 	"as_donation_conf":"0",
 	"as_bgcolor_conf":"1",
-	"ws_title_conf":"1"
+	"ws_title_conf":"0"
 }
